@@ -1,0 +1,116 @@
+.office-list {
+  width: 100%;
+  padding: 24px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.office-list h1 {
+  margin: 16px 0 8px;
+  font-size: clamp(28px, 4vw, 40px);
+  letter-spacing: normal;
+}
+
+.office-list-search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.office-list-search label {
+  font-size: 16px;
+}
+
+.office-list-search input {
+  min-width: 220px;
+  max-width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text-h);
+  background: var(--bg);
+  font: inherit;
+}
+
+.office-list button {
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text-h);
+  background: var(--bg);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.office-list button:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.office-list button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.office-list .office-list-delete {
+  color: #b32942;
+}
+
+.office-list-message {
+  margin: 16px 0;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.office-list-count {
+  margin: 0 0 10px;
+  font-size: 14px;
+}
+
+.office-list-table-wrap {
+  overflow-x: auto;
+}
+
+.office-list table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+}
+
+.office-list th,
+.office-list td {
+  padding: 12px;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+.office-list th {
+  color: var(--text-h);
+  background: var(--social-bg);
+}
+
+.office-list tbody tr:hover {
+  background: var(--social-bg);
+}
+
+.office-list td:last-child {
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .office-list {
+    padding: 16px;
+  }
+
+  .office-list-search {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .office-list-search input {
+    width: 100%;
+  }
+}

@@ -1,0 +1,27 @@
+.library-auth-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 80px 20px;
+  box-sizing: border-box;
+}
+
+.library-auth-card {
+  width: min(100%, 400px);
+  padding: 40px;
+  border: 3px solid pink;
+  border-radius: 60px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .library-auth-wrapper {
+    padding: 48px 16px;
+  }
+
+  .library-auth-card {
+    padding: 28px 20px;
+    border-radius: 40px;
+  }
+}
